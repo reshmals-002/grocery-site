@@ -1,0 +1,20 @@
+TAILWIND CSS
+-----------------
+
+- open source utiltiy - firsr class framework that helps us design websites faster by using small readymade css classeds directly
+to html
+
+common classes:
+1.color: bg-orange-900.text-black/white[no gradient needed]
+2.Margin and padding : ms,me,mt,mb,mx,my
+                     :ps pe pt pb px py
+                     :values for both:
+                          1 to 4px or 0.5 rem
+3.fontsize-text-sm/lg/xl/xxl
+4.text-bold:font-bold/semibold
+5. flex: flex,flex-col,justify-center,item-center,gap
+6. grid:grid-rows-number,grid-cols-<number>
+7. width:w-full,w-<number>
+8. height:h-screen,h-<number>,h-min
+9. hover: hover:style-classname
+
