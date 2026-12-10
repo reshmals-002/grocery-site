@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GROCERY</title>
+    <title>GROCIFY</title>
     <!-- FAVICON -->
     <link
       rel="icon"
@@ -12,37 +12,106 @@
     <!-- tailwind css -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
-  <body  class="bg-[url(/images/Bg.jpeg)] px-10 py-5 min-h-screen">
+  <body class="bg-[url(/images/Bg.jpeg)] px-20 py-5 min-h-screen">
     <!-- navbar -->
-     <nav class="flex justify-between items-center">
-        <!-- logo -->
-         <img class="w-40 cursor-pointer" src="./images/logo-preview.png" alt="logo">
-        <!-- links -->
-         <ul class="text-white flex gap-10">
-            <li><a href="#">HOME</a></li>
-            <li><a href="#">ABOUT</a></li>
-            <li><a href="#">FEATURES</a></li>
-            <li><a href="#">CONTACT</a></li>
-         </ul>
-         
-        <!-- cart logo -->
-         <img class="w-8 cursor-pointer" src="./images/cart.png" alt="">
-     </nav>
+    <nav class="flex justify-between items-center">
+      <!-- logo -->
+      <img
+        class="w-40 cursor-pointer"
+        src="./images/logo-preview.png"
+        alt="logo"
+      />
+      <!-- links -->
+      <ul class="text-white flex gap-10">
+        <li><a href="#">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#shop">SHOP</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+
+      <!-- cart logo -->
+      <img class="w-8 cursor-pointer" src="./images/cart.png" alt="cart" />
+    </nav>
     <!-- landing section -->
-     <div class="text-white grid grid-cols-2 my-20 items-center ">
-        <!-- content part -->
-         <div>
-            <h1 class="text-6xl font-bold mb-10">Groceries <br> Delivery in 15 mins</h1>
-            <p class="mb-10">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda voluptate excepturi sit ullam perferendis maiores minus aspernatur deleniti odio! Cum tempora velit dignissimos sed eius voluptas, illo quisquam deleniti nesciunt?</p>
-            <div>
-                <a class="bg-yellow-600 py-2 px-5 border rounded-4xl hover:bg-transparent mr-10" href="">Order Now</a>
-                <a href="">Download App &darr;</a>
-            </div>
-         </div>
-        <!-- image part -->
-         <img class="ml-30" src="./images/image-grocery.png" alt="grocery">
-     </div>
+    <div class="text-white grid grid-cols-2 my-20 items-center" id="about">
+      <!-- content part -->
+      <div>
+        <h1 class="text-6xl font-bold mb-10">
+          Groceries <br />
+          Delivery in 15 mins
+        </h1>
+        <p class="mb-10">
+          Welcome to Grocify, your one-stop destination for fresh, healthy, and
+          high-quality groceries. From farm-fresh fruits and vegetables to
+          everyday essentials, we offer a wide range of products at affordable
+          prices. Our mission is to make grocery shopping simple, convenient,
+          and enjoyable while bringing freshness and quality to your doorstep.
+        </p>
+        <div>
+          <a
+            class="bg-yellow-600 py-2 px-5 border rounded-4xl hover:bg-transparent mr-10"
+            href=""
+            >Order Now</a
+          >
+          <a href="">Download App &darr;</a>
+        </div>
+      </div>
+      <!-- image part -->
+      <img class="ml-30" src="./images/image-grocery.png" alt="grocery" />
+    </div>
     <!-- cards -->
+    <div id="shop">
+      <h1 class="text-white text-center font-semibold text-5xl my-20">
+        POPULAR GROCERIES
+      </h1>
+      <div class="grid grid-cols-3 gap-10 justify-items-center">
+        <!-- card 1 -->
+        <div class="w-full h-120 bg-white p-5 rounded-xl duration:1000 hover:translate-y-10">
+          <img
+            class="w-full h-100 object-cover rounded-xl "
+            src="./images/banana.png"
+            alt="grocery"
+          />
+          <h3 class="text-black font-medium mt-3">GROCERY 1</h3>
+        </div>
+        <!-- card 2 -->
+        <div class="w-full h-120 bg-white p-5 rounded-xl transition duration:300 hover:translate-y-10">
+          <img
+            class="w-full h-100 object-cover rounded-xl"
+            src="./images/fruits.png"
+            alt="grocery"
+          />
+          <h3 class="text-black font-medium mt-3">GROCERY 2</h3>
+        </div>
+        <!-- card 3 -->
+        <div class="w-full h-120 bg-white p-5 rounded-xl duration:1000 hover:translate-y-10">
+          <img
+            class="w-full h-100 object-cover rounded-xl"
+            src="./images/veggies.png"
+            alt="grocery"
+          />
+          <h3 class="text-black font-medium mt-3">GROCERY 3</h3>
+        </div>
+      </div>
+    </div>
+
     <!-- contact us -->
+     <div class="grid grid-cols-4 pt-20 text-white" id="contact">
+      <div class="col-span-1">
+        <h3 class="text-2xl font-semibold">Contact Us</h3>
+        <p class="my-3">contact@info.com</p>
+        <p>+91 9000000000</p>
+      </div>
+      <div class="col-span-2"></div>
+      <div class="col-span-1">
+        <h2 class="text-xl font-semibold">SUBSCRIBE TO OUR MAIL</h2>
+        <div class="flex items-center mt-3 gap-2">
+          <input class="border p-2" type="text" placeholder="Email">
+          <button class="bg-yellow-600 rounded-xl p-2">Subscribe</button>
+        </div>
+      </div>
+     </div>
+    <!-- footer  -->
+     <footer class="text-white font-normal text-center text-sm"> &copy;All Rights Reserved</footer>
   </body>
 </html>
